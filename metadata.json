@@ -1,0 +1,5 @@
+{
+  "name": "Crypto Price Visualizer",
+  "description": "A React application to generate beautiful, static visualizations of cryptocurrency data, perfect for sharing on social media channels like Telegram.",
+  "requestFramePermissions": []
+}
